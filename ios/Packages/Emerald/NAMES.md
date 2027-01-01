@@ -29,7 +29,10 @@ This is a display aid for supported Emerald layouts. It does not decode
 dialogue, change the ROM, add compatible ROMs or enable screens which the
 game reader could not validate. Personal nicknames take priority on the
 player's single-battle plate. The bag keeps composite and special rows,
-including TM/HM labels. Ambiguous Generation III item indices are omitted.
+including TM/HM labels. Each Generation III index pointing to a single item is
+kept, even if several indices point to the same item. An index pointing to
+multiple items falls back to the cartridge label.
 
-Run the synthetic CSV and Swift lookup test with
-`python3 -B ios/Packages/Emerald/test_names.py` on macOS.
+The standard iOS test run includes the synthetic CSV and Swift lookup tests.
+To run just these tests on macOS, use
+`python3 -B -m unittest discover -v ios/Tests -p test_emerald_names.py`.

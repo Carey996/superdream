@@ -20,18 +20,24 @@ def catalog(root):
         if row['generation_id'] == '3' and 1 <= index <= 376:
             indices[index].add(int(row['item_id']))
     # Multiple games share Generation III. Keep the cartridge label if ambiguous.
-    items = {next(iter(ids)): index for index, ids in indices.items() if len(ids) == 1}
+    # One item can still have several distinct, unambiguous game indices.
+    items = defaultdict(list)
+    for index, ids in indices.items():
+        if len(ids) == 1:
+            items[next(iter(ids))].append(index)
     result = defaultdict(dict)
     for kind, table, limit in [('species', 'pokemon_species', 386),
                                ('move', 'move', 354), ('item', 'item', 376)]:
         for row in rows(root, table + '_names'):
             locale = locales.get(row['local_language_id'])
             number = int(row[table + '_id'])
-            if kind == 'item':
-                number = items.get(number, 0)
             label = row['name'].strip()
-            if locale and 0 < number <= limit and label and label.isprintable():
-                result[locale][kind + str(number)] = label
+            if not locale or not label or not label.isprintable():
+                continue
+            numbers = items.get(number, ()) if kind == 'item' else (number,)
+            for index in numbers:
+                if 0 < index <= limit:
+                    result[locale][kind + str(index)] = label
     if not result:
         raise ValueError('No supported Emerald names found')
     return result
