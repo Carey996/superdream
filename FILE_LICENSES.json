@@ -5392,6 +5392,11 @@
       "sha256": "fa0ac37c58d987e332d40135e32d786dd288468f7f6eb052286508dd1ab0e4e9",
       "source": "ios/Tests/test_content_store.py"
     },
+    "ios/Tests/test_emerald_labels.py": {
+      "license": "MIT",
+      "sha256": "317b29d6186ed62fdc2bef94b4e5e4bda5aa1445f7de56cb171c84607d0cced3",
+      "source": "ios/Tests/test_emerald_labels.py"
+    },
     "ios/Tools/EMERALD-MODELS.md": {
       "license": "PolyForm-Noncommercial-1.0.0",
       "sha256": "0ccf68ec8e9fdb6a9faee9afa23120510b8363dc726d4b04268929c566d31d72",
