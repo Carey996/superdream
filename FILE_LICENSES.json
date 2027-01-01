@@ -1162,6 +1162,11 @@
       "sha256": "9ca22d81d10061c466ef9033dd5f9dc21898d39a37bf3bb200023cf5841d2d40",
       "source": "ios/Packages/Emerald/Materials.swift"
     },
+    "ios/Packages/Emerald/NAMES.md": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "6da547a6b06657b0425165daf0087d5f4135a4d2193241429ce4e79146b81ed6",
+      "source": "ios/Packages/Emerald/NAMES.md"
+    },
     "ios/Packages/Emerald/Package.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
       "sha256": "047339858e789b9731efc599212506f5a26dea8552fb24e3350682eb106b473e",
@@ -1244,7 +1249,7 @@
     },
     "ios/Packages/Emerald/Sources.txt": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "cc2240d17bea30fc51e3c8254f2404126971f4c0f0629bd43a09aabbb450dc71",
+      "sha256": "814b2ee627c2678b19fd4eff2c3d3a2556813882f304222439fdf7608a3b6d8c",
       "source": "ios/Packages/Emerald/Sources.txt"
     },
     "ios/Packages/Emerald/Sources/AbraRig.swift": {
@@ -2182,9 +2187,14 @@
       "sha256": "a0a3907f0bf2e5b40786164c4256e7c0fe7b8662fc3499260cc9aedc96abd7f5",
       "source": "ios/Packages/Emerald/Sources/Emerald.c"
     },
+    "ios/Packages/Emerald/Sources/EmeraldCatalog.swift": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "80281c238c97fe9573ce02d272aca06fe39c25746048183450b94a7e0e739c4f",
+      "source": "ios/Packages/Emerald/Sources/EmeraldCatalog.swift"
+    },
     "ios/Packages/Emerald/Sources/EmeraldNames.swift": {
       "license": "PolyForm-Noncommercial-1.0.0",
-      "sha256": "48350ea1b0c3b77def173960e0cdeada25111c15a14b0595111e579ca3a004eb",
+      "sha256": "7d3150213c331e590ebfb018b68f5691f9c1ff14664e90796fd777951b97a4a8",
       "source": "ios/Packages/Emerald/Sources/EmeraldNames.swift"
     },
     "ios/Packages/Emerald/Sources/EmeraldPanels.swift": {
@@ -5177,10 +5187,20 @@
       "sha256": "b87e3740aa48f775bf00e3e821772b08b59e45ab639d115ab385c4a8dc14c5db",
       "source": "ios/Packages/Emerald/Terrain.swift"
     },
+    "ios/Packages/Emerald/generate_names.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "63f277e0375181623d43c98159fa2cd158dfe86bad642bb6fdd44084f874e347",
+      "source": "ios/Packages/Emerald/generate_names.py"
+    },
     "ios/Packages/Emerald/package.json": {
       "license": "PolyForm-Noncommercial-1.0.0",
       "sha256": "78f225f2db07595624c0a6281172e66b671a848cbae85a1a9b5a3682156a62c7",
       "source": "ios/Packages/Emerald/package.json"
+    },
+    "ios/Packages/Emerald/test_names.py": {
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sha256": "24a7472703a705b41582fcb715fbb25903f9620c2f1e6bf91f2e662914135634",
+      "source": "ios/Packages/Emerald/test_names.py"
     },
     "ios/Packages/Grove/Demo.swift": {
       "license": "MIT",
